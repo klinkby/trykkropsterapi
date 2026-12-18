@@ -1,4 +1,4 @@
-baseURL = "https://beta.trykkropsterapi.nu/"
+baseURL = "https://www.trykkropsterapi.nu/"
 locale = "da-dk"
 defaultContentLanguage = "da"
 title = "TRYK - Kropsterapi Sang Massage"
@@ -25,9 +25,8 @@ enableRobotsTXT = true # genereres af layouts/robots.txt
       block = true
 
 [params]
-  # Beta-sitet må ikke indekseres — det ville konkurrere med det live
-  # trykkropsterapi.nu om de samme tekster. Sæt til false ved skift til www.
-  noindex = true
+  # true giver Disallow: / i robots.txt og et noindex-metatag (fx til et beta-site).
+  noindex = false
 
   # Alle værdier er hentet fra det nuværende www.trykkropsterapi.nu.
   logo_name    = "TRYK"

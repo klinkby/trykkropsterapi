@@ -61,25 +61,19 @@ Før første udrulning skal **Settings → Pages → Source** sættes til
 
 ### Domæne
 
-Sitet ligger indtil videre på **beta.trykkropsterapi.nu**, så det live
-trykkropsterapi.nu kan køre videre urørt imens.
+Sitet ligger på **www.trykkropsterapi.nu** og må indekseres (`noindex = false` i
+`hugo.toml`: robots.txt tillader alt og peger på sitemap.xml).
 
-DNS hos domæneudbyderen — én post:
+DNS hos domæneudbyderen:
 
 ```
-beta   CNAME   klinkby.github.io.
+www   CNAME   klinkby.github.io.
 ```
 
-Beta-sitet er sat til **ikke at blive indekseret**: `noindex = true` i
-`hugo.toml` giver både `Disallow: /` i robots.txt og et `noindex`-metatag.
+Slå **Enforce HTTPS** til i Settings → Pages, når certifikatet er udstedt.
 
-**Ved skift til www senere:**
-
-1. `static/CNAME` → `www.trykkropsterapi.nu`
-2. `baseURL` i `hugo.toml` → `https://www.trykkropsterapi.nu/`
-3. `noindex` → `false`
-4. DNS: `www CNAME klinkby.github.io.`
-5. Slå **Enforce HTTPS** til i Settings → Pages, når certifikatet er udstedt
+Sæt `noindex = true` for midlertidigt at skjule sitet igen (`Disallow: /` i
+robots.txt og et `noindex`-metatag).
 
 GitHub Pages tillader kun ét brugerdefineret domæne pr. repository.
 
