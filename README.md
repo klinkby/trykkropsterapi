@@ -62,7 +62,7 @@ Før første udrulning skal **Settings → Pages → Source** sættes til
 ### Domæne
 
 Sitet ligger på **www.trykkropsterapi.nu** og må indekseres (`noindex = false` i
-`hugo.toml`: robots.txt tillader alt og peger på sitemap.xml).
+`hugo.toml`: robots.txt tillader almindelige søgemaskiner, blokerer AI-trænings- og scraper-bots og peger på sitemap.xml).
 
 DNS hos domæneudbyderen:
 
