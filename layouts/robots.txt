@@ -17,7 +17,6 @@ User-agent: DataForSeoBot
 User-agent: DeepSeekBot
 User-agent: Diffbot
 User-agent: ERNIEBot
-User-agent: FacebookBot
 User-agent: Factset_spyderbot
 User-agent: FriendlyCrawler
 User-agent: Google-CloudVertexBot
